@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swensen's 1112 Delivery - สั่งซื้อไอศกรีม</title>
+  
+  <!-- Google Fonts: Prompt & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Leaflet CSS for Interactive Map -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    :root {
+      --primary: #E21C23;
+      --primary-dark: #B91C1C;
+      --primary-light: #FEE2E2;
+      --bg-color: #F8FAFC;
+      --card-bg: #FFFFFF;
+      --text-main: #1E293B;
+      --text-muted: #64748B;
+      --border-color: #E2E8F0;
+      --success: #10B981;
+      --warning: #F59E0B;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Prompt', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: var(--primary);
+      color: white;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 4px 12px rgba(226, 28, 35, 0.25);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Outfit', 'Prompt', sans-serif;
+      font-weight: 700;
+      font-size: 1.25rem;
+      letter-spacing: 0.5px;
+    }
+
+    .brand-logo i {
+      font-size: 1.4rem;
+    }
+
+    .header-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 0.85rem;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 6px 12px;
+      border-radius: 20px;
+      transition: all 0.2s;
+    }
+
+    .header-links a:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    /* Step Indicator */
+    .step-bar {
+      display: flex;
+      background: white;
+      padding: 12px 20px;
+      border-bottom: 1px solid var(--border-color);
+      justify-content: center;
+      gap: 24px;
+    }
+
+    .step-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .step-item.active {
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .step-number {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #E2E8F0;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+    }
+
+    .step-item.active .step-number {
+      background: var(--primary);
+      color: white;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 600px;
+      width: 100%;
+      margin: 20px auto;
+      padding: 0 16px;
+      flex: 1;
+    }
+
+    /* Cards */
+    .card {
+      background: var(--card-bg);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+      border: 1px solid var(--border-color);
+      margin-bottom: 16px;
+    }
+
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-main);
+    }
+
+    .card-title i {
+      color: var(--primary);
+    }
+
+    /* Product Summary */
+    .product-box {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .product-img {
+      width: 90px;
+      height: 90px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+    }
+
+    .product-details {
+      flex: 1;
+    }
+
+    .product-name {
+      font-weight: 700;
+      font-size: 1rem;
+      line-height: 1.3;
+      margin-bottom: 4px;
+    }
+
+    .product-category {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .product-price {
+      color: var(--primary);
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .calorie-tag {
+      display: inline-block;
+      background: #FFF7ED;
+      color: #EA580C;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-left: 8px;
+    }
+
+    /* Quantity */
+    .qty-control {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .qty-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      border: 1px solid var(--border-color);
+      background: #F1F5F9;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Map Box */
+    #map {
+      width: 100%;
+      height: 200px;
+      border-radius: 12px;
+      margin-bottom: 12px;
+      border: 1px solid var(--border-color);
+    }
+
+    .locate-btn {
+      width: 100%;
+      background: #EFF6FF;
+      color: #2563EB;
+      border: 1px solid #BFDBFE;
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin-bottom: 12px;
+      transition: all 0.2s;
+    }
+
+    .locate-btn:hover {
+      background: #DBEAFE;
+    }
+
+    /* Form Fields */
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .form-input {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+      font-size: 0.9rem;
+      background: #F8FAFC;
+      transition: border 0.2s;
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: white;
+    }
+
+    /* Price Summary Rows */
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.88rem;
+      margin-bottom: 8px;
+      color: var(--text-muted);
+    }
+
+    .price-row.total {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--primary);
+      border-top: 1px dashed var(--border-color);
+      padding-top: 10px;
+      margin-top: 10px;
+    }
+
+    /* Buttons */
+    .btn-primary {
+      width: 100%;
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 14px;
+      border-radius: 12px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(226, 28, 35, 0.3);
+      transition: all 0.2s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      width: 100%;
+      background: #E2E8F0;
+      color: var(--text-main);
+      border: none;
+      padding: 12px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    /* Step 2: QR Payment Styling */
+    .qr-container {
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    .promptpay-header {
+      background: #003B71;
+      color: white;
+      padding: 10px;
+      border-radius: 12px 12px 0 0;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .qr-box {
+      border: 2px solid #003B71;
+      border-top: none;
+      border-radius: 0 0 12px 12px;
+      padding: 20px;
+      background: white;
+    }
+
+    .qr-img {
+      width: 200px;
+      height: 200px;
+      margin: 10px auto;
+      display: block;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+    }
+
+    .timer-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #FEF3C7;
+      color: #92400E;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 20px;
+      margin: 12px 0;
+    }
+
+    /* Step 3: Success Receipt */
+    .success-icon {
+      width: 70px;
+      height: 70px;
+      background: #D1FAE5;
+      color: var(--success);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.2rem;
+      margin: 10px auto 16px;
+    }
+
+    .receipt-box {
+      background: #F8FAFC;
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 16px;
+      margin: 16px 0;
+      text-align: left;
+    }
+
+    .status-tracker {
+      display: flex;
+      justify-content: space-between;
+      margin: 20px 0;
+      position: relative;
+    }
+
+    .status-step {
+      text-align: center;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      z-index: 1;
+    }
+
+    .status-step.done {
+      color: var(--success);
+    }
+
+    .status-dot {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: #E2E8F0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 6px;
+      font-size: 0.75rem;
+    }
+
+    .status-step.done .status-dot {
+      background: var(--success);
+      color: white;
+    }
+
+    /* Hide/Show Steps */
+    .step-section {
+      display: none;
+    }
+
+    .step-section.active {
+      display: block;
+      animation: fadeIn 0.3s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navbar -->
+  <nav class="navbar">
+    <div class="brand-logo">
+      <i class="fa-solid fa-ice-cream"></i>
+      <span>SWENSEN'S 1112</span>
+    </div>
+    <div class="header-links">
+      <a href="https://www.swensens1112.com/th" target="_blank">
+        <i class="fa-solid fa-store"></i> เว็บไซต์หลัก
+      </a>
+    </div>
+  </nav>
+
+  <!-- Step Bar Indicator -->
+  <div class="step-bar">
+    <div class="step-item active" id="bar-step-1">
+      <div class="step-number">1</div>
+      <span>ที่อยู่จัดส่ง</span>
+    </div>
+    <div class="step-item" id="bar-step-2">
+      <div class="step-number">2</div>
+      <span>ชำระเงิน (QR)</span>
+    </div>
+    <div class="step-item" id="bar-step-3">
+      <div class="step-number">3</div>
+      <span>สำเร็จ</span>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- STEP 1: Product Details & Address Selection -->
+    <div class="step-section active" id="step-1">
+      
+      <!-- Selected Product Card -->
+      <div class="card">
+        <div class="card-title">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span>รายการไอศกรีมที่เลือก</span>
+        </div>
+        <div class="product-box">
+          <img src="{{ product.image_url }}" alt="{{ product.name_th }}" class="product-img">
+          <div class="product-details">
+            <h3 class="product-name">{{ product.name_th }}</h3>
+            <p class="product-category">{{ product.category_th }} • {{ product.name_en }}</p>
+            <div>
+              <span class="product-price">฿<span id="unit-price">{{ product.price|int }}</span></span>
+              <span class="calorie-tag">🔥 ~{{ nutrition.calories }} kcal</span>
+            </div>
+            <div class="qty-control">
+              <span class="form-label" style="margin:0;">จำนวน:</span>
+              <button type="button" class="qty-btn" onclick="updateQty(-1)">-</button>
+              <span id="qty-val" style="font-weight:700; width:20px; text-align:center;">1</span>
+              <button type="button" class="qty-btn" onclick="updateQty(1)">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Address & Map Card -->
+      <div class="card">
+        <div class="card-title">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <span>ตำแหน่งและที่อยู่จัดส่ง</span>
+        </div>
+
+        <button type="button" class="locate-btn" onclick="locateUser()">
+          <i class="fa-solid fa-crosshairs"></i> ใช้ตำแหน่งปัจจุบันของฉัน (GPS)
+        </button>
+
+        <!-- Leaflet Interactive Map -->
+        <div id="map"></div>
+
+        <div class="form-group">
+          <label class="form-label">ที่อยู่จัดส่ง (เลือกจากแผนที่ หรือแก้ไขได้)</label>
+          <input type="text" id="address-input" class="form-input" value="สยามพารากอน ชั้น G แขวงปทุมวัน เขตปทุมวัน กรุงเทพฯ">
+        </div>
+
+        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px;">
+          <div class="form-group">
+            <label class="form-label">ชื่อผู้รับ</label>
+            <input type="text" id="name-input" class="form-input" value="คุณลูกค้าผู้รักไอติม">
+          </div>
+          <div class="form-group">
+            <label class="form-label">เบอร์โทรศัพท์</label>
+            <input type="tel" id="phone-input" class="form-input" value="081-234-5678">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">หมายเหตุถึงร้าน (เช่น ขอน้ำแข็งแห้ง/ช้อน)</label>
+          <input type="text" id="note-input" class="form-input" placeholder="ระบุเพิ่มเติม เช่น แพ็คน้ำแข็งแห้งแน่นๆ">
+        </div>
+      </div>
+
+      <!-- Price Summary Card -->
+      <div class="card">
+        <div class="card-title">
+          <i class="fa-solid fa-receipt"></i>
+          <span>สรุปยอดชำระเงิน</span>
+        </div>
+        <div class="price-row">
+          <span>ค่าไอศกรีม (<span id="summary-qty">1</span> รายการ)</span>
+          <span>฿<span id="subtotal-val">{{ product.price|int }}</span></span>
+        </div>
+        <div class="price-row">
+          <span>ค่าจัดส่ง Delivery 1112</span>
+          <span style="color:var(--success); font-weight:600;">ฟรี (โปรโมชั่น)</span>
+        </div>
+        <div class="price-row total">
+          <span>ยอดชำระสุทธิ</span>
+          <span>฿<span id="total-val">{{ product.price|int }}</span></span>
+        </div>
+
+        <button type="button" class="btn-primary" onclick="goToStep(2)" style="margin-top:16px;">
+          <i class="fa-solid fa-arrow-right"></i> ดำเนินการชำระเงิน (฿<span id="btn-total">{{ product.price|int }}</span>)
+        </button>
+      </div>
+
+    </div>
+
+    <!-- STEP 2: Mock PromptPay QR Code with 5-Second Countdown -->
+    <div class="step-section" id="step-2">
+      <div class="card">
+        <div class="qr-container">
+          <div class="promptpay-header">
+            <i class="fa-solid fa-qrcode"></i> Thai PromptPay QR Code
+          </div>
+          <div class="qr-box">
+            <p style="font-size:0.85rem; color:var(--text-muted); margin-bottom:4px;">สแกนเพื่อชำระเงิน Swensen's 1112</p>
+            <h2 style="color:var(--primary); font-size:1.8rem; font-weight:700; margin-bottom:8px;">
+              ฿<span id="qr-total">{{ product.price|int }}</span>
+            </h2>
+
+            <!-- Mock PromptPay QR Image -->
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=SWENSENS_1112_MOCK_PAYMENT_AMOUNT_{{ product.price|int }}" alt="PromptPay QR Code" class="qr-img">
+
+            <!-- Countdown Timer -->
+            <div>
+              <div class="timer-badge" id="timer-badge">
+                <i class="fa-regular fa-clock"></i>
+                <span id="timer-text">ระบบกำลังตรวจสอบยอด... (5 วิ)</span>
+              </div>
+            </div>
+
+            <p style="font-size:0.75rem; color:var(--text-muted);">
+              ชื่อบัญชี: บมจ. เดอะ ไมเนอร์ ฟู้ด กรุ๊ป (Swensen's)
+            </p>
+          </div>
+        </div>
+
+        <!-- Action Buttons after Countdown -->
+        <div id="payment-action-buttons" style="margin-top: 16px;">
+          <button type="button" class="btn-primary" onclick="goToStep(3)">
+            <i class="fa-solid fa-circle-check"></i> จำลองการชำระเงินสำเร็จ (Mock Payment)
+          </button>
+          <button type="button" class="btn-secondary" onclick="goToStep(1)">
+            <i class="fa-solid fa-arrow-left"></i> ย้อนกลับไปแก้ไขข้อมูล
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- STEP 3: Order Placed Successfully Receipt -->
+    <div class="step-section" id="step-3">
+      <div class="card" style="text-align:center;">
+        <div class="success-icon">
+          <i class="fa-solid fa-check"></i>
+        </div>
+        <h2 style="color:var(--text-main); font-weight:700; font-size:1.4rem;">สั่งซื้อสำเร็จแล้ว! 🎉</h2>
+        <p style="color:var(--text-muted); font-size:0.85rem; margin-top:4px;">
+          ร้านกำลังเตรียมไอศกรีมถ้วยโปรดของคุณอย่างพิถีพิถัน
+        </p>
+
+        <!-- Live Status Tracker -->
+        <div class="status-tracker">
+          <div class="status-step done">
+            <div class="status-dot"><i class="fa-solid fa-check"></i></div>
+            <span>รับออเดอร์</span>
+          </div>
+          <div class="status-step done">
+            <div class="status-dot"><i class="fa-solid fa-ice-cream"></i></div>
+            <span>กำลังตักไอติม</span>
+          </div>
+          <div class="status-step">
+            <div class="status-dot"><i class="fa-solid fa-motorcycle"></i></div>
+            <span>ไรเดอร์ส่ง</span>
+          </div>
+        </div>
+
+        <!-- Receipt Box -->
+        <div class="receipt-box">
+          <div class="price-row">
+            <span>เลขที่ออเดอร์:</span>
+            <strong style="color:var(--primary);" id="order-id">#SW-89472</strong>
+          </div>
+          <div class="price-row">
+            <span>เมนู:</span>
+            <strong>{{ product.name_th }} (x<span id="receipt-qty">1</span>)</strong>
+          </div>
+          <div class="price-row">
+            <span>สถานที่จัดส่ง:</span>
+            <span id="receipt-address" style="max-width:240px; text-align:right; font-weight:600;">สยามพารากอน</span>
+          </div>
+          <div class="price-row">
+            <span>เวลาจัดส่งโดยประมาณ:</span>
+            <strong style="color:var(--success);">20 - 30 นาที</strong>
+          </div>
+          <div class="price-row total">
+            <span>ยอดชำระแล้ว (PromptPay):</span>
+            <span>฿<span id="receipt-total">{{ product.price|int }}</span></span>
+          </div>
+        </div>
+
+        <a href="https://www.swensens1112.com/th" class="btn-primary" style="text-decoration:none; margin-top:8px;">
+          <i class="fa-solid fa-utensils"></i> ดูเมนูอื่นๆ บนเว็บไซต์ Swensen's
+        </a>
+
+        <button type="button" class="btn-secondary" onclick="window.close();">
+          <i class="fa-solid fa-xmark"></i> ปิดหน้านี้ / กลับไปแชท LINE
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    const unitPrice = {{ product.price|int }};
+    let currentQty = 1;
+    let map, marker;
+    let countdownInterval;
+
+    // Initialize Map with Leaflet
+    function initMap() {
+      // Default: Siam Paragon, Bangkok (13.7460, 100.5348)
+      const defaultLat = 13.7460;
+      const defaultLng = 100.5348;
+
+      map = L.map('map').setView([defaultLat, defaultLng], 15);
+
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; OpenStreetMap contributors'
+      }).addTo(map);
+
+      // Custom Red Pin for Swensen's
+      const redIcon = L.icon({
+        iconUrl: 'https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-2x-red.png',
+        shadowUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/0.7.7/images/marker-shadow.png',
+        iconSize: [25, 41],
+        iconAnchor: [12, 41],
+        popupAnchor: [1, -34],
+        shadowSize: [41, 41]
+      });
+
+      marker = L.marker([defaultLat, defaultLng], { draggable: true, icon: redIcon }).addTo(map);
+
+      marker.bindPopup("📍 ปักหมุดที่อยู่จัดส่งตรงนี้! (ลากหมุดเพื่อเปลี่ยนได้)").openPopup();
+
+      // On Marker Drag End
+      marker.on('dragend', function(e) {
+        const pos = marker.getLatLng();
+        reverseGeocode(pos.lat, pos.lng);
+      });
+
+      // On Map Click
+      map.on('click', function(e) {
+        marker.setLatLng(e.latlng);
+        reverseGeocode(e.latlng.lat, e.latlng.lng);
+      });
+    }
+
+    // Reverse Geocode coordinates to friendly Thai address text
+    function reverseGeocode(lat, lng) {
+      document.getElementById('address-input').value = `📍 ละติจูด: ${lat.toFixed(4)}, ลองจิจูด: ${lng.toFixed(4)} (ปักหมุดแล้ว)`;
+      fetch(`https://nominatim.openstreetmap.org/reverse?format=json&lat=${lat}&lon=${lng}&zoom=18&addressdetails=1`)
+        .then(res => res.json())
+        .then(data => {
+          if (data && data.display_name) {
+            document.getElementById('address-input').value = data.display_name.split(',').slice(0, 4).join(', ');
+          }
+        })
+        .catch(err => console.log(err));
+    }
+
+    // Geolocation API to locate user
+    function locateUser() {
+      if (navigator.geolocation) {
+        document.getElementById('address-input').value = "กำลังค้นหาพิกัดปัจจุบัน...";
+        navigator.geolocation.getCurrentPosition(
+          function(position) {
+            const lat = position.coords.latitude;
+            const lng = position.coords.longitude;
+            map.setView([lat, lng], 16);
+            marker.setLatLng([lat, lng]);
+            reverseGeocode(lat, lng);
+          },
+          function(error) {
+            alert("ไม่สามารถเข้าถึงตำแหน่งได้ กรุณาคลิกเลือกตำแหน่งบนแผนที่แทนครับ");
+          },
+          { enableHighAccuracy: true, timeout: 5000 }
+        );
+      } else {
+        alert("เบราว์เซอร์ไม่รองรับ Geolocation");
+      }
+    }
+
+    // Update Quantity
+    function updateQty(delta) {
+      currentQty = Math.max(1, currentQty + delta);
+      document.getElementById('qty-val').innerText = currentQty;
+      document.getElementById('summary-qty').innerText = currentQty;
+      document.getElementById('receipt-qty').innerText = currentQty;
+
+      const total = unitPrice * currentQty;
+      document.getElementById('subtotal-val').innerText = total;
+      document.getElementById('total-val').innerText = total;
+      document.getElementById('btn-total').innerText = total;
+      document.getElementById('qr-total').innerText = total;
+      document.getElementById('receipt-total').innerText = total;
+    }
+
+    // Step Transition Controller
+    function goToStep(step) {
+      document.querySelectorAll('.step-section').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.step-item').forEach(el => el.classList.remove('active'));
+
+      document.getElementById(`step-${step}`).classList.add('active');
+      for (let i = 1; i <= step; i++) {
+        document.getElementById(`bar-step-${i}`).classList.add('active');
+      }
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      if (step === 2) {
+        startCountdown();
+      } else if (step === 3) {
+        document.getElementById('receipt-address').innerText = document.getElementById('address-input').value.substring(0, 40) + '...';
+        document.getElementById('order-id').innerText = `#SW-${Math.floor(10000 + Math.random() * 90000)}`;
+      }
+    }
+
+    // 5-Second Countdown Timer for Step 2
+    function startCountdown() {
+      let secondsLeft = 5;
+      const timerBadge = document.getElementById('timer-badge');
+      const timerText = document.getElementById('timer-text');
+      timerBadge.style.background = "#FEF3C7";
+      timerBadge.style.color = "#92400E";
+
+      clearInterval(countdownInterval);
+      countdownInterval = setInterval(() => {
+        secondsLeft--;
+        if (secondsLeft > 0) {
+          timerText.innerText = `ระบบกำลังตรวจสอบยอด... (${secondsLeft} วิ)`;
+        } else {
+          clearInterval(countdownInterval);
+          timerBadge.style.background = "#D1FAE5";
+          timerBadge.style.color = "#065F46";
+          timerText.innerHTML = `<i class="fa-solid fa-check"></i> พร้อมชำระเงินเรียบร้อย`;
+        }
+      }, 1000);
+    }
+
+    window.onload = function() {
+      initMap();
+    };
+  </script>
+</body>
+</html>

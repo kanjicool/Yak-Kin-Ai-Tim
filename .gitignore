@@ -1,0 +1,42 @@
+# Environment variables
+.env
+.env.*
+.env.local
+!*.env.example
+
+# Virtual environments
+venv
+venv/
+venv/*
+[vV][eE][nN][vV]/
+[vV][eE][nN][vV]/*
+.venv/
+.venv/*
+env/
+env/*
+ENV/
+ENV/*
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Testing & Coverage
+.pytest_cache/
+.pytest_cache/*
+.coverage
+htmlcov/
+
+# HuggingFace & Large Vector Weights (Will be generated locally via run_scraper.py)
+data/product_embeddings.pt
+*.pt
+*.bin
+*.log
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

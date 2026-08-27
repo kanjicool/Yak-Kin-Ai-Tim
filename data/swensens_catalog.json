@@ -1,0 +1,1242 @@
+[
+  {
+    "id": 983,
+    "pos_id": 460023,
+    "name_th": "<โปรโมชันลด 60%> 2 ไอศกรีม ควอท เพียง 295.-",
+    "name_en": "<Promotion 60% Off> 2 Ice cream Quarts 295.-",
+    "category_th": "โปรโมชัน",
+    "category_en": "Highlight & Promotion",
+    "price": 295.0,
+    "description": "ซื้อ 2 ไอศกรีม ควอท (รสชาติใดก็ได้) พิเศษ 295 บาท (ปกติ 738 บาท) สำหรับลูกค้าทุกคน",
+    "image_url": "https://cdn.1112delivery.com/1112one/public/images/products/SW/Aug26/500460023.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.8
+  },
+  {
+    "id": 1040,
+    "pos_id": 636099,
+    "name_th": "ซื้อ 1 แถม 1 ไอศกรีม มินิ ควอท ราคาพิเศษ 239 บาท",
+    "name_en": "Buy 1 Get 1 Ice cream Mini Quart 239.-",
+    "category_th": "โปรโมชัน",
+    "category_en": "Highlight & Promotion",
+    "price": 239.0,
+    "description": "ซื้อ 1 แถม 1 ไอศกรีม มินิ ควอท (รสชาติใดก็ได้) พิเศษ 239 บาท (ปกติ 478 บาท) สำหรับลูกค้าทุกคน",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500636099.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.3
+  },
+  {
+    "id": 1155,
+    "pos_id": 703021,
+    "name_th": "<โปรโมชัน> 2 องุ่น เคียวโฮ ไอศกรีม สมูทตี้ เพียง 179.- จากปกติ 198.-",
+    "name_en": "2 Grape Kyoho Ice Cream Smoothie Only 179.- (Normal Price 198.-)",
+    "category_th": "โปรโมชัน",
+    "category_en": "Highlight & Promotion",
+    "price": 179.0,
+    "description": "ซื้อ 2 องุ่น เคียวโฮ ไอศกรีม สมูทตี้ พิเศษ 179 บาท (ปกติ 198 บาท)",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Jul26/500703021.jpg",
+    "is_available": true,
+    "flavors": [
+      "องุ่นเคียวโฮ"
+    ],
+    "taste_tags": [
+      "เปรี้ยวสดชื่น",
+      "หวานละมุน"
+    ],
+    "popularity_score": 1.5
+  },
+  {
+    "id": 1156,
+    "pos_id": 703022,
+    "name_th": "<โปรโมชัน> 2 องุ่น เคียวโฮ ไอศกรีม สมูทตี้ ครีมชีส เพียง 215.- จากปกติ 238.-",
+    "name_en": "<Promotion> 2 Grape Kyoho Ice Cream Smoothie with Cream Cheese Only 215.- (Normal Price 238.-)",
+    "category_th": "โปรโมชัน",
+    "category_en": "Highlight & Promotion",
+    "price": 215.0,
+    "description": "ซื้อ 2 องุ่น เคียวโฮ ไอศกรีม สมูทตี้ ครีมชีส พิเศษ 215 บาท (ปกติ 238 บาท)",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Jul26/500703022.jpg",
+    "is_available": true,
+    "flavors": [
+      "องุ่นเคียวโฮ",
+      "ชีสเค้ก"
+    ],
+    "taste_tags": [
+      "เปรี้ยวสดชื่น",
+      "หวานละมุน"
+    ],
+    "popularity_score": 1.5
+  },
+  {
+    "id": 1157,
+    "pos_id": 703023,
+    "name_th": "<โปรโมชัน> 2 องุ่น เคียวโฮ ไอศกรีม สมูทตี้ ครีมชีส และองุ่นสด เพียง 229.- จากปกติ 258.-",
+    "name_en": "<Promotion> 2 Grape Kyoho Ice Cream Smoothie with Cream Cheese & Fresh Kyoho Only 229.- (Normal Price 258.-)",
+    "category_th": "โปรโมชัน",
+    "category_en": "Highlight & Promotion",
+    "price": 229.0,
+    "description": "ซื้อ 2 องุ่น เคียวโฮ ไอศกรีม สมูทตี้ ครีมชีส และองุ่นสด พิเศษ 229 บาท (ปกติ 258 บาท)",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Jul26/500703023.jpg",
+    "is_available": true,
+    "flavors": [
+      "องุ่นเคียวโฮ",
+      "ชีสเค้ก"
+    ],
+    "taste_tags": [
+      "เปรี้ยวสดชื่น",
+      "หวานละมุน"
+    ],
+    "popularity_score": 1.5
+  },
+  {
+    "id": 345,
+    "pos_id": 636083,
+    "name_th": "[Duo Set สุดคุ้ม] ซื้อ 2 ไอศกรีม มินิ ควอท เพียง 299.-",
+    "name_en": "[Duo Set] Buy 2 Ice cream Mini Quarts 299.-",
+    "category_th": "โปรโมชัน",
+    "category_en": "Highlight & Promotion",
+    "price": 299.0,
+    "description": "ซื้อ 2 ไอศกรีม มินิ ควอท (รสชาติใดก็ได้) พิเศษ 299 บาท (ปกติ 478 บาท) สำหรับลูกค้าทุกคน",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500636083.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1142,
+    "pos_id": 636307,
+    "name_th": "[Trio Set สุดคุ้ม] ซื้อ 3 ไอศกรีม ควอท เพียง 559.-",
+    "name_en": "[Trio Set] Buy 3 Ice cream Quarts 559.-",
+    "category_th": "โปรโมชัน",
+    "category_en": "Highlight & Promotion",
+    "price": 559.0,
+    "description": "ซื้อ 3 ไอศกรีม ควอท (รสชาติใดก็ได้) พิเศษ 559 บาท (ปกติ 1,107 บาท) สำหรับลูกค้าทุกคน",
+    "image_url": "https://cdn.1112delivery.com/1112one/public/images/products/SW/Aug26/500636307.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1123,
+    "pos_id": 702970,
+    "name_th": "<โปรโมชัน> ทองม้วนสดกรอบ ไส้สังขยาใบเตย มะพร้าวอ่อน",
+    "name_en": "<Promotion> Crispy Fresh Coconut Crepe with Pandan Filling & Young Coconut",
+    "category_th": "โปรโมชัน",
+    "category_en": "Highlight & Promotion",
+    "price": 115.0,
+    "description": "ทองม้วนกรอบนอกหนึบใน สอดไส้สังขยาใบเตยเนียนนุ่ม หวานละมุน ผสานเนื้อมะพร้าวอ่อน",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Jun26/500702970.jpg",
+    "is_available": true,
+    "flavors": [
+      "กะทิ / มะพร้าว"
+    ],
+    "taste_tags": [
+      "หวานละมุน",
+      "กรุบกรอบ",
+      "หนึบหนับ"
+    ],
+    "popularity_score": 1.5
+  },
+  {
+    "id": 1124,
+    "pos_id": 702971,
+    "name_th": "<โปรโมชัน> ทองม้วนสดกรอบ ไส้เผือกโมจิ",
+    "name_en": "<Promotion> Crispy Fresh Coconut Crepe with Taro Filling & Mochi",
+    "category_th": "โปรโมชัน",
+    "category_en": "Highlight & Promotion",
+    "price": 115.0,
+    "description": "ทองม้วนกรอบนอกหนึบในหอมมัน ไส้เผือกเนียนนุ่ม รสหวานกำลังดี เพิ่มความหนึบหนับของโมจิ ให้ทุกคำมีมิติของรสชาติ และเนื้อสัมผัส",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Jun26/500702971.jpg",
+    "is_available": true,
+    "flavors": [
+      "กะทิ / มะพร้าว"
+    ],
+    "taste_tags": [
+      "หวานละมุน",
+      "กรุบกรอบ",
+      "หนึบหนับ"
+    ],
+    "popularity_score": 1.5
+  },
+  {
+    "id": 1125,
+    "pos_id": 702972,
+    "name_th": "<โปรโมชัน> ทองม้วนสดกรอบ ไส้สตรอว์เบอร์รีครีมชีส",
+    "name_en": "<Promotion> Crispy Fresh Coconut Crepe with Cream Cheese & Strawberry",
+    "category_th": "โปรโมชัน",
+    "category_en": "Highlight & Promotion",
+    "price": 135.0,
+    "description": "ทองม้วนกรอบนอกหนึบใน ไส้ครีมชีสนุ่มละมุน ตัดรสด้วยสตรอว์เบอร์รีเปรี้ยวหวาน หอมอร่อยในสไตล์ร่วมสมัย",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Jun26/500702972.jpg",
+    "is_available": true,
+    "flavors": [
+      "สตรอว์เบอร์รี",
+      "กะทิ / มะพร้าว",
+      "บลูเบอร์รี",
+      "ชีสเค้ก"
+    ],
+    "taste_tags": [
+      "เปรี้ยวสดชื่น",
+      "หวานละมุน",
+      "กรุบกรอบ",
+      "หนึบหนับ"
+    ],
+    "popularity_score": 1.5
+  },
+  {
+    "id": 1126,
+    "pos_id": 702973,
+    "name_th": "<โปรโมชัน> ทองม้วนสด ไส้สังขยาใบเตย มะพร้าวอ่อน",
+    "name_en": "<Promotion> Soft Fresh Coconut Crepe with Pandan Filling & Young Coconut",
+    "category_th": "โปรโมชัน",
+    "category_en": "Highlight & Promotion",
+    "price": 105.0,
+    "description": "ทองม้วนสดเนื้อนุ่ม สอดไส้สังขยาใบเตยเข้มข้น พร้อมเนื้อมะพร้าวอ่อน ให้ความรู้สึกละเมียดละไมแบบขนมไทยดั้งเดิม",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Jun26/500702973.jpg",
+    "is_available": true,
+    "flavors": [
+      "กะทิ / มะพร้าว"
+    ],
+    "taste_tags": [
+      "เข้มข้น"
+    ],
+    "popularity_score": 1.5
+  },
+  {
+    "id": 1127,
+    "pos_id": 702974,
+    "name_th": "<โปรโมชัน> ทองม้วนสด ไส้เผือก มะพร้าวอ่อน",
+    "name_en": "<Promotion> Soft Fresh Coconut Crepe with Taro Filling & Young Coconut",
+    "category_th": "โปรโมชัน",
+    "category_en": "Highlight & Promotion",
+    "price": 105.0,
+    "description": "ทองม้วนสดไส้เผือกหอมหวาน และมะพร้าวอ่อน สร้างความอร่อยที่ลงตัวในทุกคำ",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Jun26/500702974.jpg",
+    "is_available": true,
+    "flavors": [
+      "กะทิ / มะพร้าว"
+    ],
+    "taste_tags": [
+      "หวานละมุน"
+    ],
+    "popularity_score": 1.5
+  },
+  {
+    "id": 1128,
+    "pos_id": 702975,
+    "name_th": "<โปรโมชัน> ทองม้วนสด ไส้สตรอว์เบอร์รีครีมชีส",
+    "name_en": "<Promotion> Soft Fresh Coconut Crepe with Cream Cheese & Strawberry",
+    "category_th": "โปรโมชัน",
+    "category_en": "Highlight & Promotion",
+    "price": 115.0,
+    "description": "ทองม้วนสดนุ่มละมุน ผสานครีมชีสเข้มข้น และสตรอว์เบอร์รีรสเปรี้ยวหวาน เติมเต็มความสดชื่นในสไตล์ร่วมสมัย",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Jun26/500702975.jpg",
+    "is_available": true,
+    "flavors": [
+      "สตรอว์เบอร์รี",
+      "กะทิ / มะพร้าว",
+      "บลูเบอร์รี",
+      "ชีสเค้ก"
+    ],
+    "taste_tags": [
+      "เปรี้ยวสดชื่น",
+      "หวานละมุน",
+      "เข้มข้น"
+    ],
+    "popularity_score": 1.5
+  },
+  {
+    "id": 1179,
+    "pos_id": 703054,
+    "name_th": "<โปรโมชัน> ซื้อโยเกิร์ต อะโวคาโด น้ำผึ้ง ซันเดเซต ฟรี ไอศกรีม สกู๊ป เพียง 199.-",
+    "name_en": "<Promotion> Buy Yogurt Avocado Honey Sundae Set Free 1 Scoop only 199.-",
+    "category_th": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "category_en": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "price": 199.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500703054.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.5
+  },
+  {
+    "id": 1180,
+    "pos_id": 703055,
+    "name_th": "<โปรโมชัน> ซื้อโยเกิร์ต บิสคอฟ® คุกกี้ครัมส์ ซันเดเซตฟรี ไอศกรีม สกู๊ป เพียง 199.-",
+    "name_en": "<Promotion> Buy Yogurt with Biscoff® Cookie Crumbs Sundae Set Free 1 Scoop only 199.-",
+    "category_th": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "category_en": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "price": 199.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500703055.jpg",
+    "is_available": true,
+    "flavors": [
+      "คุกกี้แอนด์ครีม"
+    ],
+    "taste_tags": [],
+    "popularity_score": 1.5
+  },
+  {
+    "id": 1181,
+    "pos_id": 703056,
+    "name_th": "<โปรโมชัน> ซื้อโยเกิร์ต โมจิเผือก ข้าวเหนียวนิล ซันเดเซต ฟรี ไอศกรีม สกู๊ป เพียง 199.-",
+    "name_en": "<Promotion> Buy Yogurt Taro Moji & Black Sticky Rice Sundae Set Free 1 Scoop only 199.-",
+    "category_th": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "category_en": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "price": 199.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500703056.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [
+      "หนึบหนับ"
+    ],
+    "popularity_score": 1.5
+  },
+  {
+    "id": 1182,
+    "pos_id": 703057,
+    "name_th": "<โปรโมชัน> ซื้อโยเกิร์ต ปีโป้ ซันเดเซต ฟรี ไอศกรีม สกู๊ป เพียง 189.-",
+    "name_en": "<Promotion> Buy Yogurt Pipo Sundae Set Free 1 Scoop only 189.-",
+    "category_th": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "category_en": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "price": 189.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500703057.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.5
+  },
+  {
+    "id": 1183,
+    "pos_id": 703058,
+    "name_th": "<โปรโมชัน> ซื้อ 2 โยเกิร์ต อะโวคาโด น้ำผึ้ง ซันเดเซต เพียง 349.-",
+    "name_en": "<Promotion> Buy 2 Yogurt Avocado Honey Sundae Set only 349.-",
+    "category_th": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "category_en": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "price": 349.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500703058.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.5
+  },
+  {
+    "id": 1184,
+    "pos_id": 703059,
+    "name_th": "<โปรโมชัน> ซื้อ 2 โยเกิร์ต บิสคอฟ® คุกกี้ครัมส์ ซันเดเซต เพียง 349.-",
+    "name_en": "<Promotion> Buy 2 Yogurt with Biscoff® Cookie Crumbs Sundae Set only 349.-",
+    "category_th": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "category_en": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "price": 349.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500703059.jpg",
+    "is_available": true,
+    "flavors": [
+      "คุกกี้แอนด์ครีม"
+    ],
+    "taste_tags": [],
+    "popularity_score": 1.5
+  },
+  {
+    "id": 1185,
+    "pos_id": 703060,
+    "name_th": "<โปรโมชัน> ซื้อ 2 โยเกิร์ต โมจิเผือก ข้าวเหนียวนิล ซันเดเซต เพียง 349.-",
+    "name_en": "<Promotion> Buy 2 Yogurt Taro Moji & Black Sticky Rice Sundae Set only 349.-",
+    "category_th": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "category_en": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "price": 349.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500703060.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [
+      "หนึบหนับ"
+    ],
+    "popularity_score": 1.5
+  },
+  {
+    "id": 1186,
+    "pos_id": 703061,
+    "name_th": "<โปรโมชัน> ซื้อ 2 โยเกิร์ต ปีโป้ ซันเดเซต เพียง 349.-",
+    "name_en": "<Promotion> Buy 2 Yogurt Pipo Sundae Set only 349.-",
+    "category_th": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "category_en": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "price": 349.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500703061.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.5
+  },
+  {
+    "id": 1175,
+    "pos_id": 703046,
+    "name_th": "โยเกิร์ต อะโวคาโด น้ำผึ้ง ซันเดเซต",
+    "name_en": "Yogurt Avocado Honey Sundae Set",
+    "category_th": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "category_en": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "price": 199.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500703046.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1176,
+    "pos_id": 703047,
+    "name_th": "โยเกิร์ต บิสคอฟ® คุกกี้ครัมส์ ซันเดเซต",
+    "name_en": "Yogurt with Biscoff® Cookie Crumbs Sundae Set",
+    "category_th": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "category_en": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "price": 199.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500703047.jpg",
+    "is_available": true,
+    "flavors": [
+      "คุกกี้แอนด์ครีม"
+    ],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1177,
+    "pos_id": 703048,
+    "name_th": "โยเกิร์ต ปีโป้ ซันเดเซต",
+    "name_en": "Yogurt Pipo Sundae Set",
+    "category_th": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "category_en": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "price": 189.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500703048.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1178,
+    "pos_id": 703049,
+    "name_th": "โยเกิร์ต โมจิเผือก ข้าวเหนียวนิล ซันเดเซต",
+    "name_en": "Yogurt Taro Moji & Black Sticky Rice Sundae Set",
+    "category_th": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "category_en": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "price": 199.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500703049.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [
+      "หนึบหนับ"
+    ],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1087,
+    "pos_id": 701248,
+    "name_th": "ไอศกรีมสกู๊ป รสชาติใหม่",
+    "name_en": "Ice Cream Scoop New Flavor",
+    "category_th": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "category_en": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "price": 69.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500701248.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1088,
+    "pos_id": 636272,
+    "name_th": "ไอศกรีมมินิ ควอท รสชาติใหม่",
+    "name_en": "Ice Cream Mini Quart New Flavor",
+    "category_th": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "category_en": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "price": 239.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500636272.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1089,
+    "pos_id": 636273,
+    "name_th": "ไอศกรีมควอท รสชาติใหม่",
+    "name_en": "Ice Cream Quart New Flavor",
+    "category_th": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "category_en": "ใหม่ ไอศกรีมโยเกิร์ต",
+    "price": 369.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500636273.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1165,
+    "pos_id": 703071,
+    "name_th": "3D ฟรุตตี้ ป็อปส์",
+    "name_en": "3D Fruity Pops",
+    "category_th": "ฟรุตตี้ ช็อกโก ป็อบส์",
+    "category_en": "Fruity Choco Pops",
+    "price": 199.0,
+    "description": "ไอศกรีมผลไม้ ทรง 3 มิติ กัดแล้วกรอบ ป๊อปทุกคำ สีสันสดใส หอมหวานสดชื่นด้วยรสผลไม้ทั้ง 6 รสชาติ ได้แก่ สตรอว์เบอร์รี เมล่อน บลูเบอร์รี องุ่น มะม่วง และพีช มาพร้อมไม้ถือง่ายกินได้สะดวก",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500703071.jpg",
+    "is_available": true,
+    "flavors": [
+      "ช็อกโกแลต",
+      "สตรอว์เบอร์รี",
+      "มะม่วง",
+      "บลูเบอร์รี",
+      "องุ่นเคียวโฮ"
+    ],
+    "taste_tags": [
+      "เปรี้ยวสดชื่น",
+      "หวานละมุน",
+      "กรุบกรอบ"
+    ],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1152,
+    "pos_id": 703015,
+    "name_th": "องุ่น เคียวโฮ ไอศกรีม สมูทตี้",
+    "name_en": "Grape Kyoho Ice Cream Smoothie",
+    "category_th": "องุ่น เคียวโฮ ไอศกรีม สมูทตี้",
+    "category_en": "Grape Kyoho Ice Cream Smoothie",
+    "price": 99.0,
+    "description": "ไอศกรีมองุ่นเคียวโฮปั่น หอมหวานสดชื่น มาพร้อมเยลลี่บุกองุ่นเขียว เคี้ยวเพลินในทุกคำ",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Jul26/500703015.jpg",
+    "is_available": true,
+    "flavors": [
+      "องุ่นเคียวโฮ"
+    ],
+    "taste_tags": [
+      "เปรี้ยวสดชื่น",
+      "หวานละมุน"
+    ],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1153,
+    "pos_id": 703016,
+    "name_th": "องุ่น เคียวโฮ ไอศกรีม สมูทตี้ ครีมชีส",
+    "name_en": "Grape Kyoho Ice Cream Smoothie with Cream Cheese",
+    "category_th": "องุ่น เคียวโฮ ไอศกรีม สมูทตี้",
+    "category_en": "Grape Kyoho Ice Cream Smoothie",
+    "price": 119.0,
+    "description": "ไอศกรีมองุ่นเคียวโฮปั่น หอมหวานสดชื่น ท็อปด้วยครีมชีสเนื้อเนียนรสละมุน ปิดท้ายด้วยเยลลี่บุกองุ่นเขียว เคี้ยวเพลินในทุกคำ",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Jul26/500703016.jpg",
+    "is_available": true,
+    "flavors": [
+      "องุ่นเคียวโฮ",
+      "ชีสเค้ก"
+    ],
+    "taste_tags": [
+      "เปรี้ยวสดชื่น",
+      "หวานละมุน"
+    ],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1154,
+    "pos_id": 703017,
+    "name_th": "องุ่น เคียวโฮ ไอศกรีม สมูทตี้ ครีมชีส และองุ่นสด",
+    "name_en": "Grape Kyoho Ice Cream Smoothie with Cream Cheese & Fresh Kyoho",
+    "category_th": "องุ่น เคียวโฮ ไอศกรีม สมูทตี้",
+    "category_en": "Grape Kyoho Ice Cream Smoothie",
+    "price": 129.0,
+    "description": "ไอศกรีมองุ่นเคียวโฮปั่น หอมหวานสดชื่น ท็อปด้วยครีมชีสเนื้อเนียนรสละมุน และเพิ่มความฉ่ำจากองุ่นสด ปิดท้ายด้วยเยลลี่บุกองุ่นเขียว เคี้ยวเพลินในทุกคำ",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Jul26/500703017.jpg",
+    "is_available": true,
+    "flavors": [
+      "องุ่นเคียวโฮ",
+      "ชีสเค้ก"
+    ],
+    "taste_tags": [
+      "เปรี้ยวสดชื่น",
+      "หวานละมุน"
+    ],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 950,
+    "pos_id": 636224,
+    "name_th": "ไอศกรีมควอท",
+    "name_en": "Ice Cream Quart",
+    "category_th": "ไอศกรีมควอท (450g)",
+    "category_en": "Ice Cream Quart (450g)",
+    "price": 369.0,
+    "description": "ไอศกรีมควอท",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/500636224.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1187,
+    "pos_id": 641834,
+    "name_th": "ไอศกรีมเค้กซี ดรีม 1.5 ปอนด์",
+    "name_en": "Sea Dream 1.5lbs. Ice Cream Cake",
+    "category_th": "ไอศกรีมเค้ก",
+    "category_en": "Ice Cream - Cake",
+    "price": 499.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500641834.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1158,
+    "pos_id": 641384,
+    "name_th": "ไอศกรีมเค้กเมจิก ยูนิคอร์น 1.5 ปอนด์",
+    "name_en": "Magic Unicorn 1.5lbs. Ice Cream Cake",
+    "category_th": "ไอศกรีมเค้ก",
+    "category_en": "Ice Cream - Cake",
+    "price": 499.0,
+    "description": "ไอศกรีมเค้ก เมจิก ยูนิคอร์น สุดน่ารัก ที่มาพร้อมไอศกรีมรสช็อกโกแลตเข้มข้น และเวรี่ สตรอว์เบอร์รีรสเปรี้ยวอมหวาน เข้ากันอย่างลงตัว ตกแต่งด้วยแผ่นช็อกโกแลตรูปยูนิคอร์น วิปครีมสีพาสเทลแสนสดใส เพิ่มสีสันด้วยเฟลคสีชมพู และสีเหลือง -ไม่สามารถปรับเปลี่ยนวิธีการตกแต่งรวมถึงไม่มีอุปกรณ์ในการตัดเค้กให้",
+    "image_url": "https://cdn.1112delivery.com/1112one/public/images/products/SW/Aug26/500641384.jpg",
+    "is_available": true,
+    "flavors": [
+      "ช็อกโกแลต",
+      "สตรอว์เบอร์รี",
+      "บลูเบอร์รี"
+    ],
+    "taste_tags": [
+      "เปรี้ยวสดชื่น",
+      "หวานละมุน",
+      "เข้มข้น"
+    ],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 939,
+    "pos_id": 641582,
+    "name_th": "ไอศกรีมเค้กทริปเปิ้ล เฟล์เวอร์ 3ปอนด์",
+    "name_en": "Triple Flavors Cake 3lbs.",
+    "category_th": "ไอศกรีมเค้ก",
+    "category_en": "Ice Cream - Cake",
+    "price": 899.0,
+    "description": "ทริปเปิ้ล เฟล์เวอร์ ไอศกรีมเค้ก 3 ปอนด์ พร้อมเลเยอร์เค้กวานิลลา ไอศกรีมรสช็อกโกแลต วานิลลา และเวรี่ สตรอว์เบอร์รี ท็อปด้วยครีมเค้ก, ช็อกโกแลตเฟลค, สับปะรด, สตรอว์เบอร์รีและเชอร์รีเคลือบช็อกโกแลต",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/5001529.jpg",
+    "is_available": true,
+    "flavors": [
+      "ช็อกโกแลต",
+      "วานิลลา",
+      "สตรอว์เบอร์รี",
+      "บลูเบอร์รี"
+    ],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1037,
+    "pos_id": 641706,
+    "name_th": "ไอศกรีมเค้กเมจิคัล ช็อกโกแลต 3 ปอนด์",
+    "name_en": "Magical Chocolate 3lbs",
+    "category_th": "ไอศกรีมเค้ก",
+    "category_en": "Ice Cream - Cake",
+    "price": 899.0,
+    "description": "ช็อกโกแลตสุด พรีเมียมสุด กับไอศกรีมเค้ก 3 ปอนด์ใหม่ เข้มเต็มช็อก หวานลงตัวพอดีทุกคำกับไอศกรีมวานิลลา, ช็อกโกแลต และมิดไนท์ บราวนีส์ เคี้ยวเพลินแสนลงตัวกับเลเยอร์เค้กบางๆ ครีมเค้กช็อกโกแลตนุ่มๆ และช็อกโกแลตบอลลูกโต",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/500641706.jpg",
+    "is_available": true,
+    "flavors": [
+      "ช็อกโกแลต",
+      "วานิลลา"
+    ],
+    "taste_tags": [
+      "หวานละมุน"
+    ],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1036,
+    "pos_id": 641707,
+    "name_th": "ไอศกรีมเค้กวันเดอร์ฟูล สตรอว์เบอร์รี 3 ปอนด์",
+    "name_en": "Wonderful Strawberry 3lbs",
+    "category_th": "ไอศกรีมเค้ก",
+    "category_en": "Ice Cream - Cake",
+    "price": 899.0,
+    "description": "เกาหลีเกาใจต้องถามหา ไอศกรีมเค้ก 3 ปอนด์ใหม่ล่าสุด พร้อมไอศกรีม 3 รสชาติ 3 เลเยอร์ ทั้งวานิลลา, เวรี่ สตรอว์เบอร์รี และทูโทน สตรอว์เบอร์รี ชีสเค้ก เข้ากันแบบแสนลงตัวละมุนลิ้น เพลินกับสตรอว์เบอร์รีล้นปอนด์รสชาติเปรี้ยวหวานลงตัว",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/500641707.jpg",
+    "is_available": true,
+    "flavors": [
+      "วานิลลา",
+      "สตรอว์เบอร์รี",
+      "บลูเบอร์รี",
+      "ชีสเค้ก"
+    ],
+    "taste_tags": [
+      "เปรี้ยวสดชื่น",
+      "หวานละมุน"
+    ],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 985,
+    "pos_id": 641610,
+    "name_th": "ไอศกรีมเค้ก โซ สตรอว์เบอร์รี 1.5 ปอนด์",
+    "name_en": "Ice Cream Cake So Strawberry 1.5lbs.",
+    "category_th": "ไอศกรีมเค้ก",
+    "category_en": "Ice Cream - Cake",
+    "price": 499.0,
+    "description": "โฉมใหม่! แสนหวานกับความหวานซ่อนเปรี้ยว ไอศกรีม 2 รสชาติ 2 สไตล์ ทั้งเวรี่ สตรอว์เบอร์รีและวานิลลา พร้อมเค้กวานิลลาบางหอมและครีมเค้กนุ่มละมุน ออนท็อปด้วยสตรอว์เบอร์รีลูกโต และพิงค์ช็อกโกแลตเฟลคสุดคิวท์!",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/500641610.jpg",
+    "is_available": true,
+    "flavors": [
+      "ช็อกโกแลต",
+      "วานิลลา",
+      "สตรอว์เบอร์รี",
+      "บลูเบอร์รี"
+    ],
+    "taste_tags": [
+      "เปรี้ยวสดชื่น",
+      "หวานละมุน"
+    ],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 984,
+    "pos_id": 641609,
+    "name_th": "ไอศกรีมเค้ก ทริปเปิ้ล ช็อกโก 1.5 ปอนด์",
+    "name_en": "Ice Cream Cake Triple Choco 1.5lbs.",
+    "category_th": "ไอศกรีมเค้ก",
+    "category_en": "Ice Cream - Cake",
+    "price": 499.0,
+    "description": "โฉมใหม่! เอาใจช็อกโกแลตเลิฟเวอร์กับไอศกรีมเค้กช็อกโกแลต 1.5 ปอนด์ ไอศกรีมช็อกโกแลตสุดเข้มข้นพร้อมวานิลลาแสนละมุนเข้ากันกับเลเยอร์เค้กวานิลลาหอมๆ พร้อมท็อปแบบทริปเปิ้ลด้วยครีมเค้กช็อกโกแลต ช็อกโกแลตโรล และช็อกโกแลตเฟลค",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/500641609.jpg",
+    "is_available": true,
+    "flavors": [
+      "ช็อกโกแลต",
+      "วานิลลา"
+    ],
+    "taste_tags": [
+      "หวานละมุน",
+      "เข้มข้น"
+    ],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 949,
+    "pos_id": 636223,
+    "name_th": "ไอศกรีม มินิ ควอท",
+    "name_en": "Ice Cream Mini Quart",
+    "category_th": "ไอศกรีมมินิ ควอท (250g)",
+    "category_en": "Ice Cream Mini Quart (250g)",
+    "price": 239.0,
+    "description": "ไอศกรีม มินิ ควอท",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/500636223.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 946,
+    "pos_id": 701221,
+    "name_th": "ไอศกรีมสกู๊ป",
+    "name_en": "Ice Cream Scoop",
+    "category_th": "ไอศกรีมสกู๊ป",
+    "category_en": "Ice Cream Scoop",
+    "price": 69.0,
+    "description": "ไอศกรีมสกู๊ป",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/500701221.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1167,
+    "pos_id": 795430,
+    "name_th": "เยลลี่ ปีโป้",
+    "name_en": "Pipo Jelly",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 30.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500795430.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1168,
+    "pos_id": 795431,
+    "name_th": "น้ำผึ้ง",
+    "name_en": "Honey Sauce",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 30.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500795431.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1169,
+    "pos_id": 795432,
+    "name_th": "ซอสบิสคอฟ®",
+    "name_en": "Biscoff Spread",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 30.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500795432.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1170,
+    "pos_id": 795433,
+    "name_th": "กราโนลา",
+    "name_en": "Granola",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 30.0,
+    "description": "",
+    "image_url": "https://cdn.1112delivery.com/1112one/public/images/products/SW/Aug26/500795433.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1171,
+    "pos_id": 795434,
+    "name_th": "บิสคอฟ® คุกกี้",
+    "name_en": "Biscoff Cookies",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 30.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500795434.jpg",
+    "is_available": true,
+    "flavors": [
+      "คุกกี้แอนด์ครีม"
+    ],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1172,
+    "pos_id": 795435,
+    "name_th": "ข้าวเหนียวนิล",
+    "name_en": "Black Sticky Rice",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 60.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500795435.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1173,
+    "pos_id": 795436,
+    "name_th": "เผือก โมจิ",
+    "name_en": "Taro Mochi",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 30.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500795436.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [
+      "หนึบหนับ"
+    ],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1174,
+    "pos_id": 795437,
+    "name_th": "อะโวคาโด",
+    "name_en": "Avocado",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 30.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Aug26/500795437.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 480,
+    "pos_id": 795290,
+    "name_th": "แฟนเวเฟอร์ โอเวอร์โหลด",
+    "name_en": "Fan Wafer Overload",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652065.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [
+      "กรุบกรอบ"
+    ],
+    "popularity_score": 1.3
+  },
+  {
+    "id": 359,
+    "pos_id": 795275,
+    "name_th": "อัลมอนด์ โอเวอร์โหลด",
+    "name_en": "Almond Overload",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652050.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [
+      "กรุบกรอบ"
+    ],
+    "popularity_score": 1.3
+  },
+  {
+    "id": 358,
+    "pos_id": 795274,
+    "name_th": "เชอร์รี่ โอเวอร์โหลด",
+    "name_en": "Cherry Overload",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652049.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.3
+  },
+  {
+    "id": 407,
+    "pos_id": 795276,
+    "name_th": "ช็อกโกแลตชิพ โอเวอร์โหลด",
+    "name_en": "Chocolate Chip Overload",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652051.jpg",
+    "is_available": true,
+    "flavors": [
+      "ช็อกโกแลต"
+    ],
+    "taste_tags": [],
+    "popularity_score": 1.3
+  },
+  {
+    "id": 416,
+    "pos_id": 795277,
+    "name_th": "เรนโบว์ โอเวอร์โหลด",
+    "name_en": "Rainbow Overload",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652052.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.3
+  },
+  {
+    "id": 417,
+    "pos_id": 795278,
+    "name_th": "มิกซ์นัท โอเวอร์โหลด",
+    "name_en": "Mixed Nut Overload",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652053.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.3
+  },
+  {
+    "id": 418,
+    "pos_id": 795279,
+    "name_th": "โอรีโอ โอเวอร์โหลด",
+    "name_en": "Oreo Overload",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652054.jpg",
+    "is_available": true,
+    "flavors": [
+      "คุกกี้แอนด์ครีม"
+    ],
+    "taste_tags": [],
+    "popularity_score": 1.3
+  },
+  {
+    "id": 419,
+    "pos_id": 795280,
+    "name_th": "ช็อกโกแลตฟัดจ์ โอเวอร์โหลด",
+    "name_en": "Chocolate Fudge Overload",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652055.jpg",
+    "is_available": true,
+    "flavors": [
+      "ช็อกโกแลต"
+    ],
+    "taste_tags": [
+      "เข้มข้น"
+    ],
+    "popularity_score": 1.3
+  },
+  {
+    "id": 483,
+    "pos_id": 795294,
+    "name_th": "ข้าวเหนียวใบเตยหอม",
+    "name_en": "Pandan Sticky Rice",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 60.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/500795294.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 420,
+    "pos_id": 795281,
+    "name_th": "แยมสตรอว์เบอร์รี โอเวอร์โหลด",
+    "name_en": "Strawberry Jam Overload",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652056.jpg",
+    "is_available": true,
+    "flavors": [
+      "สตรอว์เบอร์รี",
+      "บลูเบอร์รี"
+    ],
+    "taste_tags": [],
+    "popularity_score": 1.3
+  },
+  {
+    "id": 421,
+    "pos_id": 795282,
+    "name_th": "คาราเมล โอเวอร์โหลด",
+    "name_en": "Caramel Overload",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652057.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.3
+  },
+  {
+    "id": 422,
+    "pos_id": 795283,
+    "name_th": "คุ้กกี้ ครัมเบิ้ล โอเวอร์โหลด",
+    "name_en": "Plain Crumble Overload",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652058.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.3
+  },
+  {
+    "id": 471,
+    "pos_id": 795284,
+    "name_th": "ลูกชิด โอเวอร์โหลด",
+    "name_en": "Palm Seed Overload",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652059.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.3
+  },
+  {
+    "id": 476,
+    "pos_id": 795286,
+    "name_th": "แยมสับปะรด โอเวอร์โหลด",
+    "name_en": "Pineapple Jam Overload",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652061.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.3
+  },
+  {
+    "id": 477,
+    "pos_id": 795287,
+    "name_th": "แยมบลูเบอร์รี โอเวอร์โหลด",
+    "name_en": "Blueberry Jam Overload",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652062.jpg",
+    "is_available": true,
+    "flavors": [
+      "บลูเบอร์รี"
+    ],
+    "taste_tags": [],
+    "popularity_score": 1.3
+  },
+  {
+    "id": 479,
+    "pos_id": 795289,
+    "name_th": "ช็อกโกแลตบอล โอเวอร์โหลด",
+    "name_en": "Chocolate Ball Overload",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652064.jpg",
+    "is_available": true,
+    "flavors": [
+      "ช็อกโกแลต"
+    ],
+    "taste_tags": [],
+    "popularity_score": 1.3
+  },
+  {
+    "id": 481,
+    "pos_id": 795291,
+    "name_th": "คิดส์แฟน โอเวอร์โหลด",
+    "name_en": "Kid Fan Overload",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652066.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.3
+  },
+  {
+    "id": 482,
+    "pos_id": 795293,
+    "name_th": "บราวนี",
+    "name_en": "Brownie",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 60.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652068.jpg",
+    "is_available": true,
+    "flavors": [
+      "ช็อกโกแลต"
+    ],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 484,
+    "pos_id": 795292,
+    "name_th": "ลาวาเค้ก",
+    "name_en": "Lava Cake",
+    "category_th": "ท็อปปิ้ง",
+    "category_en": "Topping",
+    "price": 95.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/652067.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1094,
+    "pos_id": 673110,
+    "name_th": "เทียนวันเกิดลายพิเศษ - Colorful",
+    "name_en": "HBD Candles – Colorful",
+    "category_th": "เทียน",
+    "category_en": "Candles",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.1112delivery.com/1112one/public/images/products/SW/Apr26/500673110.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1095,
+    "pos_id": 673111,
+    "name_th": "เทียนวันเกิดลายพิเศษ - Pink Metallic",
+    "name_en": "HBD Candles – Pink Metallic",
+    "category_th": "เทียน",
+    "category_en": "Candles",
+    "price": 49.0,
+    "description": "",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/500673111.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  },
+  {
+    "id": 1096,
+    "pos_id": 673112,
+    "name_th": "เทียนวันเกิด",
+    "name_en": "Spiral Candles",
+    "category_th": "เทียน",
+    "category_en": "Candles",
+    "price": 19.0,
+    "description": "บรรจุ 6 เล่มต่อกล่อง",
+    "image_url": "https://cdn.swensens1112.com/public/images/products/SW/Apr26/500673112.jpg",
+    "is_available": true,
+    "flavors": [],
+    "taste_tags": [],
+    "popularity_score": 1.0
+  }
+]
